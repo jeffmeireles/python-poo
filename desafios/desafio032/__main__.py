@@ -11,3 +11,15 @@
 + depositar(valor)
 """
 
+from classes032 import *
+
+def main():
+    cc = ContaBancaria(1010, "Jefferson Campos", 1200)
+    cc.sacar(8000)
+    cc.depositar(500)
+    cc.nome = "Jefferson Meireles"
+
+    print(cc)
+
+if __name__ == "__main__":
+    main()

@@ -1,18 +1,12 @@
-# Implemente a seguinte estrutura de diagrama de classes:
-"""
-Pessoa (abstract)
------------------
-# _nome
-# _nascimento
-+ @nascimento
-+ @idade
+from classes033 import *
 
-Aluno
-------------------
-+ cursos_oficiais
-# _curso
-+ @curso
-------------------
-+ add_curso(curso)
-"""
+def main():
+    a = Aluno("Jefferson", 2003, "ADS")
 
+    a.add_curso("MODA")
+
+    print(a.cursos_oficiais)
+    print(a.__dict__)
+
+if __name__ == "__main__":
+    main()
